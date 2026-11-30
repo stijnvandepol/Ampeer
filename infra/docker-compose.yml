@@ -169,7 +169,7 @@ x-hardening: &no-new-privileges
 services:
   db:
     networks: [back]
-    image: postgres:16-alpine@sha256:cf78e76683b9ca8c5733cbbdce6c9262b45b6767934dd0a95e671f9a0fc20685
+    image: postgres:19-alpine@sha256:cac45fb483caee3668946088a1c0532db89d5285c28dbfeac889b4068296e06f
     logging: *logging
     restart: unless-stopped
     security_opt: *no-new-privileges
